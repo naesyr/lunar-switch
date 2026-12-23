@@ -1,2 +1,0 @@
-tapo
-python-dotenv
