@@ -1,1 +1,6 @@
 tapo
+requests
+python-kasa
+tinytuya
+meross-iot
+wakeonlan
